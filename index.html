@@ -1,0 +1,2972 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Akira</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="max-image-preview:large" />
+    <title>Akira</title>
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Akira &raquo; Feed"
+      href="https://akiraa.fun/index.php/feed/"
+    />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Akira &raquo; Comments Feed"
+      href="https://akiraa.fun/index.php/comments/feed/"
+    />
+    <link
+      rel="alternate"
+      title="oEmbed (JSON)"
+      type="application/json+oembed"
+      href="https://akiraa.fun/index.php/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fakiraa.fun%2F"
+    />
+    <link
+      rel="alternate"
+      title="oEmbed (XML)"
+      type="text/xml+oembed"
+      href="https://akiraa.fun/index.php/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fakiraa.fun%2F&#038;format=xml"
+    />
+    <style id="wp-img-auto-sizes-contain-inline-css">
+      img:is([sizes="auto" i], [sizes^="auto," i]) {
+        contain-intrinsic-size: 3000px 1500px;
+      }
+      /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+    </style>
+
+    <style id="wp-emoji-styles-inline-css">
+      img.wp-smiley,
+      img.emoji {
+        display: inline !important;
+        border: none !important;
+        box-shadow: none !important;
+        height: 1em !important;
+        width: 1em !important;
+        margin: 0 0.07em !important;
+        vertical-align: -0.1em !important;
+        background: none !important;
+        padding: 0 !important;
+      }
+      /*# sourceURL=wp-emoji-styles-inline-css */
+    </style>
+    <style id="wp-block-library-inline-css">
+      :root {
+        --wp-block-synced-color: #7a00df;
+        --wp-block-synced-color--rgb: 122, 0, 223;
+        --wp-bound-block-color: var(--wp-block-synced-color);
+        --wp-editor-canvas-background: #ddd;
+        --wp-admin-theme-color: #007cba;
+        --wp-admin-theme-color--rgb: 0, 124, 186;
+        --wp-admin-theme-color-darker-10: #006ba1;
+        --wp-admin-theme-color-darker-10--rgb: 0, 107, 160.5;
+        --wp-admin-theme-color-darker-20: #005a87;
+        --wp-admin-theme-color-darker-20--rgb: 0, 90, 135;
+        --wp-admin-border-width-focus: 2px;
+      }
+      @media (min-resolution: 192dpi) {
+        :root {
+          --wp-admin-border-width-focus: 1.5px;
+        }
+      }
+      .wp-element-button {
+        cursor: pointer;
+      }
+      :root .has-very-light-gray-background-color {
+        background-color: #eee;
+      }
+      :root .has-very-dark-gray-background-color {
+        background-color: #313131;
+      }
+      :root .has-very-light-gray-color {
+        color: #eee;
+      }
+      :root .has-very-dark-gray-color {
+        color: #313131;
+      }
+      :root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background {
+        background: linear-gradient(135deg, #00d084, #0693e3);
+      }
+      :root .has-purple-crush-gradient-background {
+        background: linear-gradient(135deg, #34e2e4, #4721fb 50%, #ab1dfe);
+      }
+      :root .has-hazy-dawn-gradient-background {
+        background: linear-gradient(135deg, #faaca8, #dad0ec);
+      }
+      :root .has-subdued-olive-gradient-background {
+        background: linear-gradient(135deg, #fafae1, #67a671);
+      }
+      :root .has-atomic-cream-gradient-background {
+        background: linear-gradient(135deg, #fdd79a, #004a59);
+      }
+      :root .has-nightshade-gradient-background {
+        background: linear-gradient(135deg, #330968, #31cdcf);
+      }
+      :root .has-midnight-gradient-background {
+        background: linear-gradient(135deg, #020381, #2874fc);
+      }
+      :root {
+        --wp--preset--font-size--normal: 16px;
+        --wp--preset--font-size--huge: 42px;
+      }
+      .has-regular-font-size {
+        font-size: 1em;
+      }
+      .has-larger-font-size {
+        font-size: 2.625em;
+      }
+      .has-normal-font-size {
+        font-size: var(--wp--preset--font-size--normal);
+      }
+      .has-huge-font-size {
+        font-size: var(--wp--preset--font-size--huge);
+      }
+      .has-text-align-center {
+        text-align: center;
+      }
+      .has-text-align-left {
+        text-align: left;
+      }
+      .has-text-align-right {
+        text-align: right;
+      }
+      .has-fit-text {
+        white-space: nowrap !important;
+      }
+      #end-resizable-editor-section {
+        display: none;
+      }
+      .aligncenter {
+        clear: both;
+      }
+      .items-justified-left {
+        justify-content: flex-start;
+      }
+      .items-justified-center {
+        justify-content: center;
+      }
+      .items-justified-right {
+        justify-content: flex-end;
+      }
+      .items-justified-space-between {
+        justify-content: space-between;
+      }
+      .screen-reader-text {
+        border: 0;
+        clip-path: inset(50%);
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        padding: 0;
+        position: absolute;
+        width: 1px;
+        word-wrap: normal !important;
+      }
+      .screen-reader-text:focus {
+        background-color: #ddd;
+        clip-path: none;
+        color: #444;
+        display: block;
+        font-size: 1em;
+        height: auto;
+        left: 5px;
+        line-height: normal;
+        padding: 15px 23px 14px;
+        text-decoration: none;
+        top: 5px;
+        width: auto;
+        z-index: 100000;
+      }
+      html :where(.has-border-color) {
+        border-style: solid;
+      }
+      html :where([style*="border-top-color"]) {
+        border-top-style: solid;
+      }
+      html :where([style*="border-right-color"]) {
+        border-right-style: solid;
+      }
+      html :where([style*="border-bottom-color"]) {
+        border-bottom-style: solid;
+      }
+      html :where([style*="border-left-color"]) {
+        border-left-style: solid;
+      }
+      html :where([style*="border-width"]) {
+        border-style: solid;
+      }
+      html :where([style*="border-top-width"]) {
+        border-top-style: solid;
+      }
+      html :where([style*="border-right-width"]) {
+        border-right-style: solid;
+      }
+      html :where([style*="border-bottom-width"]) {
+        border-bottom-style: solid;
+      }
+      html :where([style*="border-left-width"]) {
+        border-left-style: solid;
+      }
+      html :where(img[class*="wp-image-"]) {
+        height: auto;
+        max-width: 100%;
+      }
+      :where(figure) {
+        margin: 0 0 1em;
+      }
+      html :where(.is-position-sticky) {
+        --wp-admin--admin-bar--position-offset: var(
+          --wp-admin--admin-bar--height,
+          0px
+        );
+      }
+      @media screen and (max-width: 600px) {
+        html :where(.is-position-sticky) {
+          --wp-admin--admin-bar--position-offset: 0px;
+        }
+      }
+      /*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+    </style>
+    <style id="global-styles-inline-css">
+      :root {
+        --wp--preset--aspect-ratio--square: 1;
+        --wp--preset--aspect-ratio--4-3: 4/3;
+        --wp--preset--aspect-ratio--3-4: 3/4;
+        --wp--preset--aspect-ratio--3-2: 3/2;
+        --wp--preset--aspect-ratio--2-3: 2/3;
+        --wp--preset--aspect-ratio--16-9: 16/9;
+        --wp--preset--aspect-ratio--9-16: 9/16;
+        --wp--preset--color--black: #000000;
+        --wp--preset--color--cyan-bluish-gray: #abb8c3;
+        --wp--preset--color--white: #ffffff;
+        --wp--preset--color--pale-pink: #f78da7;
+        --wp--preset--color--vivid-red: #cf2e2e;
+        --wp--preset--color--luminous-vivid-orange: #ff6900;
+        --wp--preset--color--luminous-vivid-amber: #fcb900;
+        --wp--preset--color--light-green-cyan: #7bdcb5;
+        --wp--preset--color--vivid-green-cyan: #00d084;
+        --wp--preset--color--pale-cyan-blue: #8ed1fc;
+        --wp--preset--color--vivid-cyan-blue: #0693e3;
+        --wp--preset--color--vivid-purple: #9b51e0;
+        --wp--preset--color--base: #ffffff;
+        --wp--preset--color--contrast: #111111;
+        --wp--preset--color--accent-1: #ffee58;
+        --wp--preset--color--accent-2: #f6cff4;
+        --wp--preset--color--accent-3: #503aa8;
+        --wp--preset--color--accent-4: #686868;
+        --wp--preset--color--accent-5: #fbfaf3;
+        --wp--preset--color--accent-6: color-mix(
+          in srgb,
+          currentColor 20%,
+          transparent
+        );
+        --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(
+          135deg,
+          rgb(6, 147, 227) 0%,
+          rgb(155, 81, 224) 100%
+        );
+        --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(
+          135deg,
+          rgb(122, 220, 180) 0%,
+          rgb(0, 208, 130) 100%
+        );
+        --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(
+          135deg,
+          rgb(252, 185, 0) 0%,
+          rgb(255, 105, 0) 100%
+        );
+        --wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(
+          135deg,
+          rgb(255, 105, 0) 0%,
+          rgb(207, 46, 46) 100%
+        );
+        --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(
+          135deg,
+          rgb(238, 238, 238) 0%,
+          rgb(169, 184, 195) 100%
+        );
+        --wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(
+          135deg,
+          rgb(74, 234, 220) 0%,
+          rgb(151, 120, 209) 20%,
+          rgb(207, 42, 186) 40%,
+          rgb(238, 44, 130) 60%,
+          rgb(251, 105, 98) 80%,
+          rgb(254, 248, 76) 100%
+        );
+        --wp--preset--gradient--blush-light-purple: linear-gradient(
+          135deg,
+          rgb(255, 206, 236) 0%,
+          rgb(152, 150, 240) 100%
+        );
+        --wp--preset--gradient--blush-bordeaux: linear-gradient(
+          135deg,
+          rgb(254, 205, 165) 0%,
+          rgb(254, 45, 45) 50%,
+          rgb(107, 0, 62) 100%
+        );
+        --wp--preset--gradient--luminous-dusk: linear-gradient(
+          135deg,
+          rgb(255, 203, 112) 0%,
+          rgb(199, 81, 192) 50%,
+          rgb(65, 88, 208) 100%
+        );
+        --wp--preset--gradient--pale-ocean: linear-gradient(
+          135deg,
+          rgb(255, 245, 203) 0%,
+          rgb(182, 227, 212) 50%,
+          rgb(51, 167, 181) 100%
+        );
+        --wp--preset--gradient--electric-grass: linear-gradient(
+          135deg,
+          rgb(202, 248, 128) 0%,
+          rgb(113, 206, 126) 100%
+        );
+        --wp--preset--gradient--midnight: linear-gradient(
+          135deg,
+          rgb(2, 3, 129) 0%,
+          rgb(40, 116, 252) 100%
+        );
+        --wp--preset--font-size--small: 0.875rem;
+        --wp--preset--font-size--medium: clamp(
+          1rem,
+          1rem + ((1vw - 0.2rem) * 0.196),
+          1.125rem
+        );
+        --wp--preset--font-size--large: clamp(
+          1.125rem,
+          1.125rem + ((1vw - 0.2rem) * 0.392),
+          1.375rem
+        );
+        --wp--preset--font-size--x-large: clamp(
+          1.75rem,
+          1.75rem + ((1vw - 0.2rem) * 0.392),
+          2rem
+        );
+        --wp--preset--font-size--xx-large: clamp(
+          2.15rem,
+          2.15rem + ((1vw - 0.2rem) * 1.333),
+          3rem
+        );
+        --wp--preset--font-family--manrope: Manrope, sans-serif;
+        --wp--preset--font-family--fira-code: "Fira Code", monospace;
+        --wp--preset--spacing--20: 10px;
+        --wp--preset--spacing--30: 20px;
+        --wp--preset--spacing--40: 30px;
+        --wp--preset--spacing--50: clamp(30px, 5vw, 50px);
+        --wp--preset--spacing--60: clamp(30px, 7vw, 70px);
+        --wp--preset--spacing--70: clamp(50px, 7vw, 90px);
+        --wp--preset--spacing--80: clamp(70px, 10vw, 140px);
+        --wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);
+        --wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);
+        --wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);
+        --wp--preset--shadow--outlined:
+          6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);
+        --wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);
+      }
+      :root {
+        --wp--style--global--content-size: 645px;
+        --wp--style--global--wide-size: 1340px;
+      }
+      :where(body) {
+        margin: 0;
+      }
+      .wp-site-blocks {
+        padding-top: var(--wp--style--root--padding-top);
+        padding-bottom: var(--wp--style--root--padding-bottom);
+      }
+      .has-global-padding {
+        padding-right: var(--wp--style--root--padding-right);
+        padding-left: var(--wp--style--root--padding-left);
+      }
+      .has-global-padding > .alignfull {
+        margin-right: calc(var(--wp--style--root--padding-right) * -1);
+        margin-left: calc(var(--wp--style--root--padding-left) * -1);
+      }
+      .has-global-padding
+        :where(
+          :not(.alignfull.is-layout-flow)
+            > .has-global-padding:not(.wp-block-block, .alignfull)
+        ) {
+        padding-right: 0;
+        padding-left: 0;
+      }
+      .has-global-padding
+        :where(
+          :not(.alignfull.is-layout-flow)
+            > .has-global-padding:not(.wp-block-block, .alignfull)
+        )
+        > .alignfull {
+        margin-left: 0;
+        margin-right: 0;
+      }
+      .wp-site-blocks > .alignleft {
+        float: left;
+        margin-right: 2em;
+      }
+      .wp-site-blocks > .alignright {
+        float: right;
+        margin-left: 2em;
+      }
+      .wp-site-blocks > .aligncenter {
+        justify-content: center;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      :where(.wp-site-blocks) > * {
+        margin-block-start: 1.2rem;
+        margin-block-end: 0;
+      }
+      :where(.wp-site-blocks) > :first-child {
+        margin-block-start: 0;
+      }
+      :where(.wp-site-blocks) > :last-child {
+        margin-block-end: 0;
+      }
+      :root {
+        --wp--style--block-gap: 1.2rem;
+      }
+      :root :where(.is-layout-flow) > :first-child {
+        margin-block-start: 0;
+      }
+      :root :where(.is-layout-flow) > :last-child {
+        margin-block-end: 0;
+      }
+      :root :where(.is-layout-flow) > * {
+        margin-block-start: 1.2rem;
+        margin-block-end: 0;
+      }
+      :root :where(.is-layout-constrained) > :first-child {
+        margin-block-start: 0;
+      }
+      :root :where(.is-layout-constrained) > :last-child {
+        margin-block-end: 0;
+      }
+      :root :where(.is-layout-constrained) > * {
+        margin-block-start: 1.2rem;
+        margin-block-end: 0;
+      }
+      :root :where(.is-layout-flex) {
+        gap: 1.2rem;
+      }
+      :root :where(.is-layout-grid) {
+        gap: 1.2rem;
+      }
+      .is-layout-flow > .alignleft {
+        float: left;
+        margin-inline-start: 0;
+        margin-inline-end: 2em;
+      }
+      .is-layout-flow > .alignright {
+        float: right;
+        margin-inline-start: 2em;
+        margin-inline-end: 0;
+      }
+      .is-layout-flow > .aligncenter {
+        margin-left: auto !important;
+        margin-right: auto !important;
+      }
+      .is-layout-constrained > .alignleft {
+        float: left;
+        margin-inline-start: 0;
+        margin-inline-end: 2em;
+      }
+      .is-layout-constrained > .alignright {
+        float: right;
+        margin-inline-start: 2em;
+        margin-inline-end: 0;
+      }
+      .is-layout-constrained > .aligncenter {
+        margin-left: auto !important;
+        margin-right: auto !important;
+      }
+      .is-layout-constrained
+        > :where(:not(.alignleft):not(.alignright):not(.alignfull)) {
+        max-width: var(--wp--style--global--content-size);
+        margin-left: auto !important;
+        margin-right: auto !important;
+      }
+      .is-layout-constrained > .alignwide {
+        max-width: var(--wp--style--global--wide-size);
+      }
+      body .is-layout-flex {
+        display: flex;
+      }
+      .is-layout-flex {
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .is-layout-flex > :is(*, div) {
+        margin: 0;
+      }
+      body .is-layout-grid {
+        display: grid;
+      }
+      .is-layout-grid > :is(*, div) {
+        margin: 0;
+      }
+      body {
+        background-color: var(--wp--preset--color--base);
+        color: var(--wp--preset--color--contrast);
+        font-family: var(--wp--preset--font-family--manrope);
+        font-size: var(--wp--preset--font-size--large);
+        font-weight: 300;
+        letter-spacing: -0.1px;
+        line-height: 1.4;
+        --wp--style--root--padding-top: 0px;
+        --wp--style--root--padding-right: var(--wp--preset--spacing--50);
+        --wp--style--root--padding-bottom: 0px;
+        --wp--style--root--padding-left: var(--wp--preset--spacing--50);
+      }
+      a:where(:not(.wp-element-button)) {
+        color: currentColor;
+        text-decoration: underline;
+      }
+      :root :where(a:where(:not(.wp-element-button)):hover) {
+        text-decoration: none;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-weight: 400;
+        letter-spacing: -0.1px;
+        line-height: 1.125;
+      }
+      h1 {
+        font-size: var(--wp--preset--font-size--xx-large);
+      }
+      h2 {
+        font-size: var(--wp--preset--font-size--x-large);
+      }
+      h3 {
+        font-size: var(--wp--preset--font-size--large);
+      }
+      h4 {
+        font-size: var(--wp--preset--font-size--medium);
+      }
+      h5 {
+        font-size: var(--wp--preset--font-size--small);
+        letter-spacing: 0.5px;
+      }
+      h6 {
+        font-size: var(--wp--preset--font-size--small);
+        font-weight: 700;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+      }
+      :root :where(.wp-element-button, .wp-block-button__link) {
+        background-color: var(--wp--preset--color--contrast);
+        border-width: 0;
+        color: var(--wp--preset--color--base);
+        font-family: inherit;
+        font-size: var(--wp--preset--font-size--medium);
+        font-style: inherit;
+        font-weight: inherit;
+        letter-spacing: inherit;
+        line-height: inherit;
+        padding-top: 1rem;
+        padding-right: 2.25rem;
+        padding-bottom: 1rem;
+        padding-left: 2.25rem;
+        text-decoration: none;
+        text-transform: inherit;
+      }
+      :root :where(.wp-element-button:hover, .wp-block-button__link:hover) {
+        background-color: color-mix(
+          in srgb,
+          var(--wp--preset--color--contrast) 85%,
+          transparent
+        );
+        border-color: transparent;
+        color: var(--wp--preset--color--base);
+      }
+      :root :where(.wp-element-button:focus, .wp-block-button__link:focus) {
+        outline-color: var(--wp--preset--color--accent-4);
+        outline-offset: 2px;
+      }
+      :root
+        :where(
+          .wp-element-caption,
+          .wp-block-audio figcaption,
+          .wp-block-embed figcaption,
+          .wp-block-gallery figcaption,
+          .wp-block-image figcaption,
+          .wp-block-table figcaption,
+          .wp-block-video figcaption
+        ) {
+        font-size: var(--wp--preset--font-size--small);
+        line-height: 1.4;
+      }
+      .has-black-color {
+        color: var(--wp--preset--color--black) !important;
+      }
+      .has-cyan-bluish-gray-color {
+        color: var(--wp--preset--color--cyan-bluish-gray) !important;
+      }
+      .has-white-color {
+        color: var(--wp--preset--color--white) !important;
+      }
+      .has-pale-pink-color {
+        color: var(--wp--preset--color--pale-pink) !important;
+      }
+      .has-vivid-red-color {
+        color: var(--wp--preset--color--vivid-red) !important;
+      }
+      .has-luminous-vivid-orange-color {
+        color: var(--wp--preset--color--luminous-vivid-orange) !important;
+      }
+      .has-luminous-vivid-amber-color {
+        color: var(--wp--preset--color--luminous-vivid-amber) !important;
+      }
+      .has-light-green-cyan-color {
+        color: var(--wp--preset--color--light-green-cyan) !important;
+      }
+      .has-vivid-green-cyan-color {
+        color: var(--wp--preset--color--vivid-green-cyan) !important;
+      }
+      .has-pale-cyan-blue-color {
+        color: var(--wp--preset--color--pale-cyan-blue) !important;
+      }
+      .has-vivid-cyan-blue-color {
+        color: var(--wp--preset--color--vivid-cyan-blue) !important;
+      }
+      .has-vivid-purple-color {
+        color: var(--wp--preset--color--vivid-purple) !important;
+      }
+      .has-base-color {
+        color: var(--wp--preset--color--base) !important;
+      }
+      .has-contrast-color {
+        color: var(--wp--preset--color--contrast) !important;
+      }
+      .has-accent-1-color {
+        color: var(--wp--preset--color--accent-1) !important;
+      }
+      .has-accent-2-color {
+        color: var(--wp--preset--color--accent-2) !important;
+      }
+      .has-accent-3-color {
+        color: var(--wp--preset--color--accent-3) !important;
+      }
+      .has-accent-4-color {
+        color: var(--wp--preset--color--accent-4) !important;
+      }
+      .has-accent-5-color {
+        color: var(--wp--preset--color--accent-5) !important;
+      }
+      .has-accent-6-color {
+        color: var(--wp--preset--color--accent-6) !important;
+      }
+      .has-black-background-color {
+        background-color: var(--wp--preset--color--black) !important;
+      }
+      .has-cyan-bluish-gray-background-color {
+        background-color: var(--wp--preset--color--cyan-bluish-gray) !important;
+      }
+      .has-white-background-color {
+        background-color: var(--wp--preset--color--white) !important;
+      }
+      .has-pale-pink-background-color {
+        background-color: var(--wp--preset--color--pale-pink) !important;
+      }
+      .has-vivid-red-background-color {
+        background-color: var(--wp--preset--color--vivid-red) !important;
+      }
+      .has-luminous-vivid-orange-background-color {
+        background-color: var(
+          --wp--preset--color--luminous-vivid-orange
+        ) !important;
+      }
+      .has-luminous-vivid-amber-background-color {
+        background-color: var(
+          --wp--preset--color--luminous-vivid-amber
+        ) !important;
+      }
+      .has-light-green-cyan-background-color {
+        background-color: var(--wp--preset--color--light-green-cyan) !important;
+      }
+      .has-vivid-green-cyan-background-color {
+        background-color: var(--wp--preset--color--vivid-green-cyan) !important;
+      }
+      .has-pale-cyan-blue-background-color {
+        background-color: var(--wp--preset--color--pale-cyan-blue) !important;
+      }
+      .has-vivid-cyan-blue-background-color {
+        background-color: var(--wp--preset--color--vivid-cyan-blue) !important;
+      }
+      .has-vivid-purple-background-color {
+        background-color: var(--wp--preset--color--vivid-purple) !important;
+      }
+      .has-base-background-color {
+        background-color: var(--wp--preset--color--base) !important;
+      }
+      .has-contrast-background-color {
+        background-color: var(--wp--preset--color--contrast) !important;
+      }
+      .has-accent-1-background-color {
+        background-color: var(--wp--preset--color--accent-1) !important;
+      }
+      .has-accent-2-background-color {
+        background-color: var(--wp--preset--color--accent-2) !important;
+      }
+      .has-accent-3-background-color {
+        background-color: var(--wp--preset--color--accent-3) !important;
+      }
+      .has-accent-4-background-color {
+        background-color: var(--wp--preset--color--accent-4) !important;
+      }
+      .has-accent-5-background-color {
+        background-color: var(--wp--preset--color--accent-5) !important;
+      }
+      .has-accent-6-background-color {
+        background-color: var(--wp--preset--color--accent-6) !important;
+      }
+      .has-black-border-color {
+        border-color: var(--wp--preset--color--black) !important;
+      }
+      .has-cyan-bluish-gray-border-color {
+        border-color: var(--wp--preset--color--cyan-bluish-gray) !important;
+      }
+      .has-white-border-color {
+        border-color: var(--wp--preset--color--white) !important;
+      }
+      .has-pale-pink-border-color {
+        border-color: var(--wp--preset--color--pale-pink) !important;
+      }
+      .has-vivid-red-border-color {
+        border-color: var(--wp--preset--color--vivid-red) !important;
+      }
+      .has-luminous-vivid-orange-border-color {
+        border-color: var(
+          --wp--preset--color--luminous-vivid-orange
+        ) !important;
+      }
+      .has-luminous-vivid-amber-border-color {
+        border-color: var(--wp--preset--color--luminous-vivid-amber) !important;
+      }
+      .has-light-green-cyan-border-color {
+        border-color: var(--wp--preset--color--light-green-cyan) !important;
+      }
+      .has-vivid-green-cyan-border-color {
+        border-color: var(--wp--preset--color--vivid-green-cyan) !important;
+      }
+      .has-pale-cyan-blue-border-color {
+        border-color: var(--wp--preset--color--pale-cyan-blue) !important;
+      }
+      .has-vivid-cyan-blue-border-color {
+        border-color: var(--wp--preset--color--vivid-cyan-blue) !important;
+      }
+      .has-vivid-purple-border-color {
+        border-color: var(--wp--preset--color--vivid-purple) !important;
+      }
+      .has-base-border-color {
+        border-color: var(--wp--preset--color--base) !important;
+      }
+      .has-contrast-border-color {
+        border-color: var(--wp--preset--color--contrast) !important;
+      }
+      .has-accent-1-border-color {
+        border-color: var(--wp--preset--color--accent-1) !important;
+      }
+      .has-accent-2-border-color {
+        border-color: var(--wp--preset--color--accent-2) !important;
+      }
+      .has-accent-3-border-color {
+        border-color: var(--wp--preset--color--accent-3) !important;
+      }
+      .has-accent-4-border-color {
+        border-color: var(--wp--preset--color--accent-4) !important;
+      }
+      .has-accent-5-border-color {
+        border-color: var(--wp--preset--color--accent-5) !important;
+      }
+      .has-accent-6-border-color {
+        border-color: var(--wp--preset--color--accent-6) !important;
+      }
+      .has-vivid-cyan-blue-to-vivid-purple-gradient-background {
+        background: var(
+          --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple
+        ) !important;
+      }
+      .has-light-green-cyan-to-vivid-green-cyan-gradient-background {
+        background: var(
+          --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan
+        ) !important;
+      }
+      .has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background {
+        background: var(
+          --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange
+        ) !important;
+      }
+      .has-luminous-vivid-orange-to-vivid-red-gradient-background {
+        background: var(
+          --wp--preset--gradient--luminous-vivid-orange-to-vivid-red
+        ) !important;
+      }
+      .has-very-light-gray-to-cyan-bluish-gray-gradient-background {
+        background: var(
+          --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray
+        ) !important;
+      }
+      .has-cool-to-warm-spectrum-gradient-background {
+        background: var(
+          --wp--preset--gradient--cool-to-warm-spectrum
+        ) !important;
+      }
+      .has-blush-light-purple-gradient-background {
+        background: var(--wp--preset--gradient--blush-light-purple) !important;
+      }
+      .has-blush-bordeaux-gradient-background {
+        background: var(--wp--preset--gradient--blush-bordeaux) !important;
+      }
+      .has-luminous-dusk-gradient-background {
+        background: var(--wp--preset--gradient--luminous-dusk) !important;
+      }
+      .has-pale-ocean-gradient-background {
+        background: var(--wp--preset--gradient--pale-ocean) !important;
+      }
+      .has-electric-grass-gradient-background {
+        background: var(--wp--preset--gradient--electric-grass) !important;
+      }
+      .has-midnight-gradient-background {
+        background: var(--wp--preset--gradient--midnight) !important;
+      }
+      .has-small-font-size {
+        font-size: var(--wp--preset--font-size--small) !important;
+      }
+      .has-medium-font-size {
+        font-size: var(--wp--preset--font-size--medium) !important;
+      }
+      .has-large-font-size {
+        font-size: var(--wp--preset--font-size--large) !important;
+      }
+      .has-x-large-font-size {
+        font-size: var(--wp--preset--font-size--x-large) !important;
+      }
+      .has-xx-large-font-size {
+        font-size: var(--wp--preset--font-size--xx-large) !important;
+      }
+      .has-manrope-font-family {
+        font-family: var(--wp--preset--font-family--manrope) !important;
+      }
+      .has-fira-code-font-family {
+        font-family: var(--wp--preset--font-family--fira-code) !important;
+      }
+      /*# sourceURL=global-styles-inline-css */
+    </style>
+    <style id="wp-block-template-skip-link-inline-css">
+      .skip-link.screen-reader-text {
+        border: 0;
+        clip-path: inset(50%);
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        padding: 0;
+        position: absolute !important;
+        width: 1px;
+        word-wrap: normal !important;
+      }
+
+      .skip-link.screen-reader-text:focus {
+        background-color: #eee;
+        clip-path: none;
+        color: #444;
+        display: block;
+        font-size: 1em;
+        height: auto;
+        left: 5px;
+        line-height: normal;
+        padding: 15px 23px 14px;
+        text-decoration: none;
+        top: 5px;
+        width: auto;
+        z-index: 100000;
+      }
+      /*# sourceURL=wp-block-template-skip-link-inline-css */
+    </style>
+    <style id="twentytwentyfive-style-inline-css">
+      a {
+        text-decoration-thickness: 1px !important;
+        text-underline-offset: 0.1em;
+      }
+      :where(.wp-site-blocks :focus) {
+        outline-width: 2px;
+        outline-style: solid;
+      }
+      .wp-block-navigation
+        .wp-block-navigation-submenu
+        .wp-block-navigation-item:not(:last-child) {
+        margin-bottom: 3px;
+      }
+      .wp-block-navigation
+        .wp-block-navigation-item
+        .wp-block-navigation-item__content {
+        outline-offset: 4px;
+      }
+      .wp-block-navigation
+        .wp-block-navigation-item
+        ul.wp-block-navigation__submenu-container
+        .wp-block-navigation-item__content {
+        outline-offset: 0;
+      }
+      blockquote,
+      caption,
+      figcaption,
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6,
+      p {
+        text-wrap: pretty;
+      }
+      .more-link {
+        display: block;
+      }
+      :where(pre) {
+        overflow-x: auto;
+      }
+      /*# sourceURL=https://akiraa.fun/wp-content/themes/twentytwentyfive/style.min.css */
+    </style>
+    <link
+      rel="stylesheet"
+      id="elementor-frontend-css"
+      href="https://akiraa.fun/wp-content/plugins/elementor/assets/css/frontend-lite.min.css?ver=3.23.4"
+      media="all"
+    />
+    <link
+      rel="stylesheet"
+      id="swiper-css"
+      href="https://akiraa.fun/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5"
+      media="all"
+    />
+    <link
+      rel="stylesheet"
+      id="elementor-post-7-css"
+      href="https://akiraa.fun/wp-content/uploads/elementor/css/post-7.css?ver=1768420834"
+      media="all"
+    />
+    <link
+      rel="stylesheet"
+      id="elementor-pro-css"
+      href="https://akiraa.fun/wp-content/plugins/elementor-pro/assets/css/frontend-lite.min.css?ver=3.23.3"
+      media="all"
+    />
+    <link
+      rel="stylesheet"
+      id="elementor-global-css"
+      href="https://akiraa.fun/wp-content/uploads/elementor/css/global.css?ver=1768421355"
+      media="all"
+    />
+    <link
+      rel="stylesheet"
+      id="elementor-post-8-css"
+      href="https://akiraa.fun/wp-content/uploads/elementor/css/post-8.css?ver=1768631848"
+      media="all"
+    />
+    <link
+      rel="stylesheet"
+      id="google-fonts-1-css"
+      href="https://fonts.googleapis.com/css?family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto+Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CStaatliches%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CNews+Cycle%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&#038;display=swap&#038;ver=6.9"
+      media="all"
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
+    <link
+      rel="https://api.w.org/"
+      href="https://akiraa.fun/index.php/wp-json/"
+    />
+    <link
+      rel="alternate"
+      title="JSON"
+      type="application/json"
+      href="https://akiraa.fun/index.php/wp-json/wp/v2/pages/8"
+    />
+    <link
+      rel="EditURI"
+      type="application/rsd+xml"
+      title="RSD"
+      href="https://akiraa.fun/xmlrpc.php?rsd"
+    />
+    <meta name="generator" content="WordPress 6.9" />
+    <link rel="canonical" href="https://akiraa.fun/" />
+    <link rel="shortlink" href="https://akiraa.fun/" />
+    <meta
+      name="generator"
+      content="Elementor 3.23.4; features: e_optimized_css_loading, e_font_icon_svg, additional_custom_breakpoints, e_optimized_control_loading, e_lazyload, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap"
+    />
+    <style>
+      .e-con.e-parent:nth-of-type(n + 4):not(.e-lazyloaded):not(.e-no-lazyload),
+      .e-con.e-parent:nth-of-type(n + 4):not(.e-lazyloaded):not(.e-no-lazyload)
+        * {
+        background-image: none !important;
+      }
+      @media screen and (max-height: 1024px) {
+        .e-con.e-parent:nth-of-type(n + 3):not(.e-lazyloaded):not(
+            .e-no-lazyload
+          ),
+        .e-con.e-parent:nth-of-type(n + 3):not(.e-lazyloaded):not(
+            .e-no-lazyload
+          )
+          * {
+          background-image: none !important;
+        }
+      }
+      @media screen and (max-height: 640px) {
+        .e-con.e-parent:nth-of-type(n + 2):not(.e-lazyloaded):not(
+            .e-no-lazyload
+          ),
+        .e-con.e-parent:nth-of-type(n + 2):not(.e-lazyloaded):not(
+            .e-no-lazyload
+          )
+          * {
+          background-image: none !important;
+        }
+      }
+    </style>
+    <style class="wp-fonts-local">
+      @font-face {
+        font-family: Manrope;
+        font-style: normal;
+        font-weight: 200 800;
+        font-display: fallback;
+        src: url("https://akiraa.fun/wp-content/themes/twentytwentyfive/assets/fonts/manrope/Manrope-VariableFont_wght.woff2")
+          format("woff2");
+      }
+      @font-face {
+        font-family: "Fira Code";
+        font-style: normal;
+        font-weight: 300 700;
+        font-display: fallback;
+        src: url("https://akiraa.fun/wp-content/themes/twentytwentyfive/assets/fonts/fira-code/FiraCode-VariableFont_wght.woff2")
+          format("woff2");
+      }
+    </style>
+    <link
+      rel="icon"
+      href="https://akiraa.fun/wp-content/uploads/2026/01/cropped-AKIRA-02-32x32.png"
+      sizes="32x32"
+    />
+    <link
+      rel="icon"
+      href="https://akiraa.fun/wp-content/uploads/2026/01/cropped-AKIRA-02-192x192.png"
+      sizes="192x192"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="https://akiraa.fun/wp-content/uploads/2026/01/cropped-AKIRA-02-180x180.png"
+    />
+    <meta
+      name="msapplication-TileImage"
+      content="https://akiraa.fun/wp-content/uploads/2026/01/cropped-AKIRA-02-270x270.png"
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+  </head>
+  <body
+    class="home wp-singular page-template page-template-elementor_canvas page page-id-8 wp-embed-responsive wp-theme-twentytwentyfive elementor-default elementor-template-canvas elementor-kit-7 elementor-page elementor-page-8"
+  >
+    <div
+      data-elementor-type="wp-post"
+      data-elementor-id="8"
+      class="elementor elementor-8"
+      data-elementor-post-type="page"
+    >
+      <div
+        class="elementor-element elementor-element-94a3457 e-flex e-con-boxed e-con e-parent"
+        data-id="94a3457"
+        data-element_type="container"
+        data-settings='{"background_background":"video","background_video_link":"http:\/\/akiraa.fun\/wp-content\/uploads\/2026\/01\/AKIRA-BG-HEAD.mp4","background_play_on_mobile":"yes"}'
+      >
+        <div class="e-con-inner">
+          <div class="elementor-background-video-container">
+            <video
+              class="elementor-background-video-hosted elementor-html5-video"
+              autoplay
+              muted
+              playsinline
+              loop
+            ></video>
+          </div>
+          <div
+            class="elementor-element elementor-element-976e423 elementor-widget elementor-widget-html"
+            data-id="976e423"
+            data-element_type="widget"
+            data-widget_type="html.default"
+          >
+            <div class="elementor-widget-container">
+              <style>
+                #akira-flame-canvas {
+                  position: fixed;
+                  left: 0;
+                  bottom: 0;
+                  width: 100vw;
+                  height: 100vh;
+                  pointer-events: none;
+                  z-index: 999;
+                }
+              </style>
+
+              <canvas id="akira-flame-canvas"></canvas>
+
+              <script>
+                (function () {
+                  const canvas = document.getElementById("akira-flame-canvas");
+                  const ctx = canvas.getContext("2d");
+
+                  let w, h;
+                  let particles = [];
+
+                  function resize() {
+                    w = canvas.width = window.innerWidth;
+                    h = canvas.height = window.innerHeight;
+                  }
+                  resize();
+                  window.addEventListener("resize", resize);
+
+                  function spawn() {
+                    particles.push({
+                      x: Math.random() * w,
+                      y: h + 20,
+                      r: Math.random() * 2 + 1,
+                      vy: Math.random() * 1.2 + 0.6,
+                      life: 1,
+                    });
+                  }
+
+                  function draw() {
+                    ctx.clearRect(0, 0, w, h);
+
+                    particles.forEach((p) => {
+                      p.y -= p.vy;
+                      p.life -= 0.01;
+
+                      const g = ctx.createRadialGradient(
+                        p.x,
+                        p.y,
+                        0,
+                        p.x,
+                        p.y,
+                        p.r * 6,
+                      );
+                      g.addColorStop(0, `rgba(255,180,90,${p.life})`);
+                      g.addColorStop(0.4, `rgba(255,90,20,${p.life})`);
+                      g.addColorStop(1, "rgba(255,0,0,0)");
+
+                      ctx.fillStyle = g;
+                      ctx.beginPath();
+                      ctx.arc(p.x, p.y, p.r * 5, 0, Math.PI * 2);
+                      ctx.fill();
+                    });
+
+                    particles = particles.filter(
+                      (p) => p.life > 0 && p.y > -40,
+                    );
+                    requestAnimationFrame(draw);
+                  }
+
+                  setInterval(spawn, 80);
+                  draw();
+                })();
+              </script>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-afd1d50 e-con-full e-flex e-con e-child"
+            data-id="afd1d50"
+            data-element_type="container"
+          >
+            <div
+              class="elementor-element elementor-element-424720e elementor-widget elementor-widget-html"
+              data-id="424720e"
+              data-element_type="widget"
+              data-widget_type="html.default"
+            >
+              <div class="elementor-widget-container">
+                <style>
+                  /* NAVBAR WRAP */
+                  .akira-navbar {
+                    position: relative;
+                    max-width: 1200px;
+                    margin: 0px auto;
+                    padding: 12px 22px;
+                    background: linear-gradient(180deg, #120000, #050000);
+                    border: 1px solid rgba(255, 80, 40, 0.45);
+                    border-radius: 999px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    box-shadow:
+                      0 0 30px rgba(255, 60, 30, 0.35),
+                      inset 0 0 18px rgba(255, 80, 40, 0.12);
+                    font-family: "Staatliches", sans-serif;
+                    overflow: hidden;
+                  }
+
+                  /* FIRE GLOW */
+                  .akira-navbar::before {
+                    content: "";
+                    position: absolute;
+                    inset: -2px;
+                    background:
+                      radial-gradient(
+                        circle at left center,
+                        rgba(255, 120, 40, 0.45),
+                        transparent 60%
+                      ),
+                      radial-gradient(
+                        circle at right center,
+                        rgba(255, 40, 0, 0.45),
+                        transparent 60%
+                      );
+                    filter: blur(10px);
+                    opacity: 0.6;
+                    animation: navFire 4s infinite alternate;
+                    pointer-events: none;
+                  }
+
+                  @keyframes navFire {
+                    from {
+                      opacity: 0.4;
+                    }
+                    to {
+                      opacity: 0.85;
+                    }
+                  }
+
+                  /* LOGO */
+                  .akira-logo {
+                    display: flex;
+                    align-items: center;
+                    gap: 12px;
+                    z-index: 2;
+                  }
+
+                  .akira-logo img {
+                    height: 42px;
+                    width: auto;
+                    display: block;
+                  }
+
+                  /* MENU */
+                  .akira-menu {
+                    display: flex;
+                    gap: 28px;
+                    z-index: 2;
+                  }
+
+                  .akira-menu a {
+                    position: relative;
+                    text-decoration: none;
+                    font-size: 18px;
+                    letter-spacing: 1.5px;
+                    color: #fff;
+                    padding: 10px 18px;
+                    border-radius: 999px;
+                    transition: 0.3s ease;
+                  }
+
+                  /* HOVER */
+                  .akira-menu a:hover {
+                    color: #ffb347;
+                    background: rgba(255, 80, 40, 0.15);
+                    box-shadow: 0 0 16px rgba(255, 120, 40, 0.6);
+                  }
+
+                  /* ACTIVE PRESS */
+                  .akira-menu a:active {
+                    transform: scale(0.95);
+                  }
+
+                  /* MOBILE */
+                  @media (max-width: 768px) {
+                    .akira-navbar {
+                      flex-direction: column;
+                      gap: 14px;
+                      border-radius: 28px;
+                    }
+                    .akira-menu {
+                      gap: 18px;
+                    }
+                  }
+                </style>
+
+                <div class="akira-navbar">
+                  <div class="akira-logo">
+                    <img
+                      decoding="async"
+                      src="http://akiraa.fun/wp-content/uploads/2026/01/Asset-5.png"
+                      alt="AKIRA Logo"
+                    />
+                  </div>
+
+                  <div class="akira-menu">
+                    <a href="https://x.com/akiraattack" target="_blank"
+                      >TWITTER</a
+                    >
+                    <a href="https://t.me/theoriginofakira" target="_blank"
+                      >TELEGRAM</a
+                    >
+                    <a
+                      href="https://dexscreener.com/ethereum/0xComingSoon"
+                      target="_blank"
+                      >CHART</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-08fe42f elementor-widget elementor-widget-spacer"
+            data-id="08fe42f"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <style>
+                /*! elementor - v3.23.0 - 05-08-2024 */
+                .elementor-column .elementor-spacer-inner {
+                  height: var(--spacer-size);
+                }
+                .e-con {
+                  --container-widget-width: 100%;
+                }
+                .e-con-inner > .elementor-widget-spacer,
+                .e-con > .elementor-widget-spacer {
+                  width: var(--container-widget-width, var(--spacer-size));
+                  --align-self: var(--container-widget-align-self, initial);
+                  --flex-shrink: 0;
+                }
+                .e-con-inner
+                  > .elementor-widget-spacer
+                  > .elementor-widget-container,
+                .e-con
+                  > .elementor-widget-spacer
+                  > .elementor-widget-container {
+                  height: 100%;
+                  width: 100%;
+                }
+                .e-con-inner
+                  > .elementor-widget-spacer
+                  > .elementor-widget-container
+                  > .elementor-spacer,
+                .e-con
+                  > .elementor-widget-spacer
+                  > .elementor-widget-container
+                  > .elementor-spacer {
+                  height: 100%;
+                }
+                .e-con-inner
+                  > .elementor-widget-spacer
+                  > .elementor-widget-container
+                  > .elementor-spacer
+                  > .elementor-spacer-inner,
+                .e-con
+                  > .elementor-widget-spacer
+                  > .elementor-widget-container
+                  > .elementor-spacer
+                  > .elementor-spacer-inner {
+                  height: var(--container-widget-height, var(--spacer-size));
+                }
+                .e-con-inner > .elementor-widget-spacer.elementor-widget-empty,
+                .e-con > .elementor-widget-spacer.elementor-widget-empty {
+                  position: relative;
+                  min-height: 22px;
+                  min-width: 22px;
+                }
+                .e-con-inner
+                  > .elementor-widget-spacer.elementor-widget-empty
+                  .elementor-widget-empty-icon,
+                .e-con
+                  > .elementor-widget-spacer.elementor-widget-empty
+                  .elementor-widget-empty-icon {
+                  position: absolute;
+                  top: 0;
+                  bottom: 0;
+                  left: 0;
+                  right: 0;
+                  margin: auto;
+                  padding: 0;
+                  width: 22px;
+                  height: 22px;
+                }
+              </style>
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-1490f78 e-con-full e-flex e-con e-child"
+            data-id="1490f78"
+            data-element_type="container"
+          >
+            <div
+              class="elementor-element elementor-element-39f3d38 elementor-widget elementor-widget-heading"
+              data-id="39f3d38"
+              data-element_type="widget"
+              data-widget_type="heading.default"
+            >
+              <div class="elementor-widget-container">
+                <style>
+                  /*! elementor - v3.23.0 - 05-08-2024 */
+                  .elementor-heading-title {
+                    padding: 0;
+                    margin: 0;
+                    line-height: 1;
+                  }
+                  .elementor-widget-heading
+                    .elementor-heading-title[class*="elementor-size-"]
+                    > a {
+                    color: inherit;
+                    font-size: inherit;
+                    line-height: inherit;
+                  }
+                  .elementor-widget-heading
+                    .elementor-heading-title.elementor-size-small {
+                    font-size: 15px;
+                  }
+                  .elementor-widget-heading
+                    .elementor-heading-title.elementor-size-medium {
+                    font-size: 19px;
+                  }
+                  .elementor-widget-heading
+                    .elementor-heading-title.elementor-size-large {
+                    font-size: 29px;
+                  }
+                  .elementor-widget-heading
+                    .elementor-heading-title.elementor-size-xl {
+                    font-size: 39px;
+                  }
+                  .elementor-widget-heading
+                    .elementor-heading-title.elementor-size-xxl {
+                    font-size: 59px;
+                  }
+                </style>
+                <h2 class="elementor-heading-title elementor-size-default">
+                  The Fire Fist
+                </h2>
+              </div>
+            </div>
+            <div
+              class="elementor-element elementor-element-a05f0d9 elementor-widget elementor-widget-html"
+              data-id="a05f0d9"
+              data-element_type="widget"
+              data-widget_type="html.default"
+            >
+              <div class="elementor-widget-container">
+                <style>
+                  /* WRAPPER */
+                  .akira-ca-wrap {
+                    display: flex;
+                    justify-content: center;
+                    margin: 0px 0;
+                    font-family: "Staatliches", sans-serif;
+                  }
+
+                  /* CONTAINER */
+                  .akira-ca-box {
+                    display: flex;
+                    align-items: center;
+                    gap: 16px;
+                    background: linear-gradient(135deg, #120000, #050000);
+                    border: 1px solid rgba(255, 80, 40, 0.45);
+                    border-radius: 999px;
+                    padding: 12px 18px 14px 28px;
+                    box-shadow:
+                      0 0 25px rgba(255, 60, 30, 0.35),
+                      inset 0 0 18px rgba(255, 80, 40, 0.12);
+                    position: relative;
+                    overflow: hidden;
+                  }
+
+                  /* FIRE GLOW */
+                  .akira-ca-box::before {
+                    content: "";
+                    position: absolute;
+                    inset: -2px;
+                    background:
+                      radial-gradient(
+                        circle at top left,
+                        rgba(255, 120, 40, 0.6),
+                        transparent 55%
+                      ),
+                      radial-gradient(
+                        circle at bottom right,
+                        rgba(255, 40, 0, 0.6),
+                        transparent 55%
+                      );
+                    opacity: 0.6;
+                    filter: blur(10px);
+                    z-index: -1;
+                    animation: firePulse 3s infinite alternate;
+                  }
+
+                  @keyframes firePulse {
+                    from {
+                      opacity: 0.35;
+                    }
+                    to {
+                      opacity: 0.85;
+                    }
+                  }
+
+                  /* CA TEXT */
+                  .akira-ca-text {
+                    color: #fff;
+                    font-size: 15px;
+                    letter-spacing: 1.2px;
+                    white-space: nowrap;
+                    overflow: hidden;
+                    text-overflow: ellipsis;
+                    max-width: 420px;
+                    text-shadow: 0 0 6px rgba(255, 60, 30, 0.45);
+                  }
+
+                  /* COPY BUTTON */
+                  .akira-ca-copy {
+                    cursor: pointer;
+                    border: none;
+                    outline: none;
+                    font-family: "Staatliches", sans-serif;
+                    font-size: 18px;
+                    letter-spacing: 1.5px;
+                    padding: 14px 30px;
+                    border-radius: 999px;
+                    color: #fff;
+                    background: linear-gradient(135deg, #ff2a00, #ff8c00);
+                    box-shadow:
+                      0 0 20px rgba(255, 60, 30, 0.6),
+                      inset 0 0 14px rgba(255, 255, 255, 0.15);
+                    transition: 0.3s ease;
+                  }
+
+                  /* HOVER */
+                  .akira-ca-copy:hover {
+                    transform: translateY(-2px) scale(1.05);
+                    box-shadow:
+                      0 0 35px rgba(255, 60, 30, 0.9),
+                      0 0 70px rgba(255, 120, 40, 0.6);
+                  }
+
+                  /* ACTIVE */
+                  .akira-ca-copy:active {
+                    transform: scale(0.95);
+                  }
+
+                  /* COPIED STATE */
+                  .akira-ca-copy.copied {
+                    background: linear-gradient(135deg, #ff8c00, #ffb347);
+                    box-shadow: 0 0 25px rgba(255, 140, 0, 0.9);
+                  }
+
+                  /* MOBILE */
+                  @media (max-width: 768px) {
+                    .akira-ca-box {
+                      flex-direction: column;
+                      gap: 12px;
+                      border-radius: 22px;
+                      padding: 20px;
+                    }
+                    .akira-ca-text {
+                      max-width: 260px;
+                      text-align: center;
+                    }
+                  }
+                </style>
+
+                <div class="akira-ca-wrap">
+                  <div class="akira-ca-box">
+                    <div class="akira-ca-text" id="akiraCA">0xComingSoon</div>
+                    <button class="akira-ca-copy" id="copyBtn">COPY CA</button>
+                  </div>
+                </div>
+
+                <script>
+                  document
+                    .getElementById("copyBtn")
+                    .addEventListener("click", function () {
+                      const caText =
+                        document.getElementById("akiraCA").innerText;
+                      navigator.clipboard.writeText(caText).then(() => {
+                        this.classList.add("copied");
+                        this.innerText = "COPIED";
+                        setTimeout(() => {
+                          this.classList.remove("copied");
+                          this.innerText = "COPY CA";
+                        }, 1500);
+                      });
+                    });
+                </script>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-4c2df2e elementor-widget elementor-widget-spacer"
+            data-id="4c2df2e"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="elementor-element elementor-element-edf7a83 e-flex e-con-boxed e-con e-parent"
+        data-id="edf7a83"
+        data-element_type="container"
+        data-settings='{"background_background":"classic"}'
+      >
+        <div class="e-con-inner">
+          <div
+            class="elementor-element elementor-element-d3104a3 elementor-widget elementor-widget-spacer"
+            data-id="d3104a3"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-00a5907 e-con-full e-grid e-con e-child"
+            data-id="00a5907"
+            data-element_type="container"
+          >
+            <div
+              class="elementor-element elementor-element-3d3afa8 e-con-full e-flex e-con e-child"
+              data-id="3d3afa8"
+              data-element_type="container"
+            >
+              <div
+                class="elementor-element elementor-element-b5709bf elementor-widget elementor-widget-heading"
+                data-id="b5709bf"
+                data-element_type="widget"
+                data-widget_type="heading.default"
+              >
+                <div class="elementor-widget-container">
+                  <h2 class="elementor-heading-title elementor-size-default">
+                    The Origin of Akira
+                  </h2>
+                </div>
+              </div>
+              <div
+                class="elementor-element elementor-element-ec9f256 elementor-widget elementor-widget-heading"
+                data-id="ec9f256"
+                data-element_type="widget"
+                data-widget_type="heading.default"
+              >
+                <div class="elementor-widget-container">
+                  <h2 class="elementor-heading-title elementor-size-default">
+                    Before the cities fell, Akira was forged in conflict. Deep
+                    beneath a collapsing metropolis, an unstable core reactor
+                    detonated—releasing an energy known only as Ignis Pulse.
+                    While everything around it was erased, one fighter remained
+                    standing. The energy fused with Akira’s body, crystallizing
+                    into his right arm. From that moment, his fist no longer
+                    struck with muscle alone—but with living fire.
+                  </h2>
+                </div>
+              </div>
+            </div>
+            <div
+              class="elementor-element elementor-element-437f66d e-con-full e-flex e-con e-child"
+              data-id="437f66d"
+              data-element_type="container"
+            ></div>
+          </div>
+          <div
+            class="elementor-element elementor-element-cdb8a2c elementor-widget elementor-widget-image"
+            data-id="cdb8a2c"
+            data-element_type="widget"
+            data-widget_type="image.default"
+          >
+            <div class="elementor-widget-container">
+              <style>
+                /*! elementor - v3.23.0 - 05-08-2024 */
+                .elementor-widget-image {
+                  text-align: center;
+                }
+                .elementor-widget-image a {
+                  display: inline-block;
+                }
+                .elementor-widget-image a img[src$=".svg"] {
+                  width: 48px;
+                }
+                .elementor-widget-image img {
+                  vertical-align: middle;
+                  display: inline-block;
+                }
+              </style>
+              <img
+                fetchpriority="high"
+                decoding="async"
+                width="1024"
+                height="968"
+                src="https://akiraa.fun/wp-content/uploads/2026/01/Asset-7-1024x968.png"
+                class="attachment-large size-large wp-image-21"
+                alt=""
+                srcset="
+                  https://akiraa.fun/wp-content/uploads/2026/01/Asset-7-1024x968.png 1024w,
+                  https://akiraa.fun/wp-content/uploads/2026/01/Asset-7-300x284.png   300w,
+                  https://akiraa.fun/wp-content/uploads/2026/01/Asset-7-768x726.png   768w,
+                  https://akiraa.fun/wp-content/uploads/2026/01/Asset-7.png          1084w
+                "
+                sizes="(max-width: 1024px) 100vw, 1024px"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="elementor-element elementor-element-52f2409 e-flex e-con-boxed e-con e-parent"
+        data-id="52f2409"
+        data-element_type="container"
+        data-settings='{"background_background":"classic"}'
+      >
+        <div class="e-con-inner">
+          <div
+            class="elementor-element elementor-element-d989cf9 elementor-widget elementor-widget-spacer"
+            data-id="d989cf9"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-2469187 e-con-full e-grid e-con e-child"
+            data-id="2469187"
+            data-element_type="container"
+          >
+            <div
+              class="elementor-element elementor-element-c93301f e-con-full e-flex e-con e-child"
+              data-id="c93301f"
+              data-element_type="container"
+            >
+              <div
+                class="elementor-element elementor-element-44db889 elementor-widget elementor-widget-image"
+                data-id="44db889"
+                data-element_type="widget"
+                data-widget_type="image.default"
+              >
+                <div class="elementor-widget-container">
+                  <img
+                    decoding="async"
+                    width="793"
+                    height="1020"
+                    src="https://akiraa.fun/wp-content/uploads/2026/01/Asset-8.png"
+                    class="attachment-large size-large wp-image-23"
+                    alt=""
+                    srcset="
+                      https://akiraa.fun/wp-content/uploads/2026/01/Asset-8.png         793w,
+                      https://akiraa.fun/wp-content/uploads/2026/01/Asset-8-233x300.png 233w,
+                      https://akiraa.fun/wp-content/uploads/2026/01/Asset-8-768x988.png 768w
+                    "
+                    sizes="(max-width: 793px) 100vw, 793px"
+                  />
+                </div>
+              </div>
+            </div>
+            <div
+              class="elementor-element elementor-element-9bd714e e-con-full e-flex e-con e-child"
+              data-id="9bd714e"
+              data-element_type="container"
+            >
+              <div
+                class="elementor-element elementor-element-3ee0723 elementor-widget elementor-widget-heading"
+                data-id="3ee0723"
+                data-element_type="widget"
+                data-widget_type="heading.default"
+              >
+                <div class="elementor-widget-container">
+                  <h2 class="elementor-heading-title elementor-size-default">
+                    Power Without Distance
+                  </h2>
+                </div>
+              </div>
+              <div
+                class="elementor-element elementor-element-c206572 elementor-widget elementor-widget-heading"
+                data-id="c206572"
+                data-element_type="widget"
+                data-widget_type="heading.default"
+              >
+                <div class="elementor-widget-container">
+                  <h2 class="elementor-heading-title elementor-size-default">
+                    Akira’s power manifests through direct combat. There are no
+                    weapons, no machines, and no distance between him and his
+                    target. Every punch releases compressed heat and kinetic
+                    force at the moment of impact, creating a controlled
+                    explosion on contact. The flames do not burn freely—they
+                    respond to Akira’s intent, igniting only when his fist
+                    connects. Once the strike is complete, the fire fades
+                    instantly. The power is not drawn from the environment or
+                    fueled by external sources. The fire is not borrowed. It is
+                    generated from within.
+                  </h2>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="elementor-element elementor-element-16e389a e-flex e-con-boxed e-con e-parent"
+        data-id="16e389a"
+        data-element_type="container"
+        data-settings='{"background_background":"classic"}'
+      >
+        <div class="e-con-inner">
+          <div
+            class="elementor-element elementor-element-fb3b26a elementor-widget elementor-widget-spacer"
+            data-id="fb3b26a"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-b8e1116 e-con-full e-flex e-con e-child"
+            data-id="b8e1116"
+            data-element_type="container"
+          >
+            <div
+              class="elementor-element elementor-element-e2faf19 elementor-widget elementor-widget-heading"
+              data-id="e2faf19"
+              data-element_type="widget"
+              data-widget_type="heading.default"
+            >
+              <div class="elementor-widget-container">
+                <h2 class="elementor-heading-title elementor-size-default">
+                  How to Buy AKIRA
+                </h2>
+              </div>
+            </div>
+            <div
+              class="elementor-element elementor-element-03508a2 elementor-widget elementor-widget-html"
+              data-id="03508a2"
+              data-element_type="widget"
+              data-widget_type="html.default"
+            >
+              <div class="elementor-widget-container">
+                <!-- GOOGLE FONT -->
+                <link
+                  href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap"
+                  rel="stylesheet"
+                />
+
+                <style>
+                  :root {
+                    --fire-red: #ff3b1f;
+                    --fire-orange: #ff8c00;
+                    --dark-bg: #0b0b0b;
+                  }
+
+                  /* WRAPPER */
+                  .akira-faq {
+                    max-width: 900px;
+                    margin: 0px auto;
+                    padding: 0 20px;
+                    font-family: "Staatliches", sans-serif;
+                  }
+
+                  /* TITLE */
+                  .akira-faq h2 {
+                    text-align: center;
+                    font-size: 48px;
+                    letter-spacing: 3px;
+                    color: #fff;
+                    margin-bottom: 40px;
+                    text-shadow:
+                      0 0 10px var(--fire-red),
+                      0 0 30px rgba(255, 60, 30, 0.6);
+                  }
+
+                  /* ITEM */
+                  .akira-faq .faq-item {
+                    position: relative;
+                    background: linear-gradient(180deg, #120000, #050000);
+                    border: 1px solid rgba(255, 80, 40, 0.35);
+                    border-radius: 16px;
+                    margin-bottom: 18px;
+                    overflow: hidden;
+                    box-shadow:
+                      0 0 25px rgba(255, 60, 30, 0.15),
+                      inset 0 0 20px rgba(255, 80, 40, 0.08);
+                  }
+
+                  /* HEADER */
+                  .akira-faq .faq-header {
+                    cursor: pointer;
+                    padding: 22px 26px;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    color: #fff;
+                    font-size: 24px;
+                    letter-spacing: 1.5px;
+                    background: linear-gradient(
+                      90deg,
+                      rgba(255, 60, 30, 0.25),
+                      transparent
+                    );
+                    transition: 0.3s ease;
+                  }
+
+                  .akira-faq .faq-header:hover {
+                    background: linear-gradient(
+                      90deg,
+                      rgba(255, 120, 40, 0.45),
+                      transparent
+                    );
+                  }
+
+                  /* ICON */
+                  .akira-faq .faq-icon {
+                    font-size: 28px;
+                    color: var(--fire-orange);
+                    transition: 0.3s ease;
+                  }
+
+                  /* CONTENT */
+                  .akira-faq .faq-content {
+                    max-height: 0;
+                    overflow: hidden;
+                    background: #050000;
+                    transition: max-height 0.45s ease;
+                  }
+
+                  .akira-faq .faq-content p {
+                    padding: 22px 26px 26px;
+                    margin: 0;
+                    font-size: 18px;
+                    line-height: 1.6;
+                    letter-spacing: 0.5px;
+                    color: #ddd;
+                    text-shadow: 0 0 6px rgba(255, 60, 30, 0.25);
+                  }
+
+                  /* ACTIVE */
+                  .akira-faq .faq-item.active .faq-content {
+                    max-height: 300px;
+                  }
+
+                  .akira-faq .faq-item.active .faq-icon {
+                    transform: rotate(45deg);
+                    color: #ff2a00;
+                  }
+
+                  /* FIRE GLOW */
+                  .akira-faq .faq-item::after {
+                    content: "";
+                    position: absolute;
+                    inset: 0;
+                    pointer-events: none;
+                    background:
+                      radial-gradient(
+                        circle at top left,
+                        rgba(255, 80, 40, 0.18),
+                        transparent 60%
+                      ),
+                      radial-gradient(
+                        circle at bottom right,
+                        rgba(255, 140, 0, 0.12),
+                        transparent 60%
+                      );
+                    animation: fireGlow 4s infinite alternate;
+                  }
+
+                  @keyframes fireGlow {
+                    from {
+                      opacity: 0.4;
+                    }
+                    to {
+                      opacity: 0.8;
+                    }
+                  }
+
+                  /* MOBILE */
+                  @media (max-width: 600px) {
+                    .akira-faq h2 {
+                      font-size: 36px;
+                    }
+                    .akira-faq .faq-header {
+                      font-size: 20px;
+                    }
+                  }
+                </style>
+
+                <div class="akira-faq">
+                  <div class="faq-item">
+                    <div class="faq-header">
+                      Step 1 — Prepare Your Wallet
+                      <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-content">
+                      <p>
+                        Use a supported wallet and ensure it’s connected to the
+                        correct network. A small amount of native gas is
+                        required to complete the transaction.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="faq-item">
+                    <div class="faq-header">
+                      Step 2 — Get the Contract Address
+                      <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-content">
+                      <p>
+                        Copy the official AKIRA contract address from this
+                        website. Always verify the address before proceeding.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="faq-item">
+                    <div class="faq-header">
+                      Step 3 — Open a Decentralized Exchange
+                      <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-content">
+                      <p>
+                        Open a supported decentralized exchange and connect your
+                        wallet.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="faq-item">
+                    <div class="faq-header">
+                      Step 4 — Swap for AKIRA
+                      <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-content">
+                      <p>
+                        Paste the AKIRA contract address, choose the amount you
+                        want to swap, and confirm the transaction.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="faq-item">
+                    <div class="faq-header">
+                      Step 5 — Hold AKIRA
+                      <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-content">
+                      <p>
+                        Once the transaction is complete, AKIRA will appear in
+                        your wallet. You are now holding the Fire Fist.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <script>
+                  document
+                    .querySelectorAll(".akira-faq .faq-header")
+                    .forEach((header) => {
+                      header.addEventListener("click", () => {
+                        const item = header.parentElement;
+                        document
+                          .querySelectorAll(".akira-faq .faq-item")
+                          .forEach((i) => {
+                            if (i !== item) i.classList.remove("active");
+                          });
+                        item.classList.toggle("active");
+                      });
+                    });
+                </script>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-bac59c6 elementor-widget elementor-widget-spacer"
+            data-id="bac59c6"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="elementor-element elementor-element-2c318e3 e-flex e-con-boxed e-con e-parent"
+        data-id="2c318e3"
+        data-element_type="container"
+        data-settings='{"background_background":"classic"}'
+      >
+        <div class="e-con-inner">
+          <div
+            class="elementor-element elementor-element-0b922e2 elementor-widget elementor-widget-spacer"
+            data-id="0b922e2"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-eac2d90 e-con-full e-flex e-con e-child"
+            data-id="eac2d90"
+            data-element_type="container"
+          >
+            <div
+              class="elementor-element elementor-element-f834575 elementor-widget elementor-widget-heading"
+              data-id="f834575"
+              data-element_type="widget"
+              data-widget_type="heading.default"
+            >
+              <div class="elementor-widget-container">
+                <h2 class="elementor-heading-title elementor-size-default">
+                  Among the Flames
+                </h2>
+              </div>
+            </div>
+            <div
+              class="elementor-element elementor-element-b996b9b elementor-widget elementor-widget-heading"
+              data-id="b996b9b"
+              data-element_type="widget"
+              data-widget_type="heading.default"
+            >
+              <div class="elementor-widget-container">
+                <h2 class="elementor-heading-title elementor-size-default">
+                  Among the Flames is where those who follow Akira gather. This
+                  is the inner circle where updates move first, discussions stay
+                  active, and the fire never fades. No noise, no
+                  distractions—only those who stand close enough to feel the
+                  heat.
+                </h2>
+              </div>
+            </div>
+            <div
+              class="elementor-element elementor-element-bf1c998 elementor-widget elementor-widget-html"
+              data-id="bf1c998"
+              data-element_type="widget"
+              data-widget_type="html.default"
+            >
+              <div class="elementor-widget-container">
+                <style>
+                  /* FIRE BUTTON */
+                  .akira-join-wrap {
+                    display: flex;
+                    justify-content: center;
+                    margin: 0px 0;
+                  }
+
+                  .akira-join-btn {
+                    position: relative;
+                    font-family: "Staatliches", sans-serif;
+                    font-size: 18px;
+                    letter-spacing: 2px;
+                    padding: 12px 34px;
+                    color: #fff;
+                    text-decoration: none;
+                    background: linear-gradient(135deg, #ff2a00, #ff8c00);
+                    border-radius: 999px;
+                    box-shadow:
+                      0 0 25px rgba(255, 60, 30, 0.6),
+                      0 0 60px rgba(255, 120, 40, 0.35),
+                      inset 0 0 18px rgba(255, 255, 255, 0.15);
+                    transition: 0.3s ease;
+                    overflow: hidden;
+                  }
+
+                  /* FIRE GLOW */
+                  .akira-join-btn::before {
+                    content: "";
+                    position: absolute;
+                    inset: -2px;
+                    background:
+                      radial-gradient(
+                        circle at top left,
+                        rgba(255, 120, 40, 0.9),
+                        transparent 55%
+                      ),
+                      radial-gradient(
+                        circle at bottom right,
+                        rgba(255, 40, 0, 0.9),
+                        transparent 55%
+                      );
+                    opacity: 0.6;
+                    filter: blur(10px);
+                    z-index: -1;
+                    animation: firePulse 3s infinite alternate;
+                  }
+
+                  @keyframes firePulse {
+                    from {
+                      opacity: 0.4;
+                    }
+                    to {
+                      opacity: 0.9;
+                    }
+                  }
+
+                  /* SHINE */
+                  .akira-join-btn::after {
+                    content: "";
+                    position: absolute;
+                    top: -120%;
+                    left: -40%;
+                    width: 40%;
+                    height: 300%;
+                    background: linear-gradient(
+                      120deg,
+                      transparent,
+                      rgba(255, 255, 255, 0.45),
+                      transparent
+                    );
+                    transform: rotate(25deg);
+                    transition: 0.6s ease;
+                  }
+
+                  /* HOVER */
+                  .akira-join-btn:hover {
+                    transform: translateY(-3px) scale(1.04);
+                    box-shadow:
+                      0 0 40px rgba(255, 60, 30, 0.9),
+                      0 0 90px rgba(255, 120, 40, 0.6);
+                  }
+
+                  .akira-join-btn:hover::after {
+                    left: 120%;
+                  }
+
+                  /* ACTIVE */
+                  .akira-join-btn:active {
+                    transform: scale(0.96);
+                  }
+
+                  /* MOBILE */
+                  @media (max-width: 600px) {
+                    .akira-join-btn {
+                      font-size: 22px;
+                      padding: 16px 40px;
+                    }
+                  }
+                </style>
+
+                <div class="akira-join-wrap">
+                  <a
+                    href="https://t.me/theoriginofakira"
+                    class="akira-join-btn"
+                  >
+                    JOIN OUR COMMUNITY
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-e27de2a elementor-widget elementor-widget-image"
+            data-id="e27de2a"
+            data-element_type="widget"
+            data-widget_type="image.default"
+          >
+            <div class="elementor-widget-container">
+              <img
+                decoding="async"
+                width="928"
+                height="1024"
+                src="https://akiraa.fun/wp-content/uploads/2026/01/Asset-11-928x1024.png"
+                class="attachment-large size-large wp-image-27"
+                alt=""
+                srcset="
+                  https://akiraa.fun/wp-content/uploads/2026/01/Asset-11-928x1024.png 928w,
+                  https://akiraa.fun/wp-content/uploads/2026/01/Asset-11-272x300.png  272w,
+                  https://akiraa.fun/wp-content/uploads/2026/01/Asset-11-768x847.png  768w,
+                  https://akiraa.fun/wp-content/uploads/2026/01/Asset-11.png          947w
+                "
+                sizes="(max-width: 928px) 100vw, 928px"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="elementor-element elementor-element-9138560 e-flex e-con-boxed e-con e-parent"
+        data-id="9138560"
+        data-element_type="container"
+        data-settings='{"background_background":"classic"}'
+      >
+        <div class="e-con-inner">
+          <div
+            class="elementor-element elementor-element-d5024e9 elementor-widget elementor-widget-html"
+            data-id="d5024e9"
+            data-element_type="widget"
+            data-widget_type="html.default"
+          >
+            <div class="elementor-widget-container">
+              <style>
+                /* FOOTER WRAP */
+                .akira-footer {
+                  position: relative;
+                  background: linear-gradient(180deg, #050000, #000);
+                  padding: 70px 20px 40px;
+                  font-family: "Staatliches", sans-serif;
+                  overflow: hidden;
+                }
+
+                /* FIRE GLOW BACKGROUND */
+                .akira-footer::before {
+                  content: "";
+                  position: absolute;
+                  inset: 0;
+                  background:
+                    radial-gradient(
+                      circle at top center,
+                      rgba(255, 60, 30, 0.25),
+                      transparent 60%
+                    ),
+                    radial-gradient(
+                      circle at bottom center,
+                      rgba(255, 140, 0, 0.15),
+                      transparent 65%
+                    );
+                  animation: footerGlow 5s infinite alternate;
+                  pointer-events: none;
+                }
+
+                @keyframes footerGlow {
+                  from {
+                    opacity: 0.4;
+                  }
+                  to {
+                    opacity: 0.8;
+                  }
+                }
+
+                /* CONTAINER */
+                .akira-footer-inner {
+                  max-width: 1200px;
+                  margin: 0 auto;
+                  display: grid;
+                  grid-template-columns: 1fr 1fr 1fr;
+                  gap: 40px;
+                  position: relative;
+                  z-index: 2;
+                }
+
+                /* BRAND */
+                .footer-brand h3 {
+                  font-size: 36px;
+                  letter-spacing: 3px;
+                  color: #fff;
+                  margin: 0 0 12px;
+                  text-shadow: 0 0 18px rgba(255, 60, 30, 0.7);
+                }
+
+                .footer-brand p {
+                  font-size: 16px;
+                  letter-spacing: 1px;
+                  color: #bbb;
+                  line-height: 1.6;
+                  max-width: 320px;
+                }
+
+                /* LINKS */
+                .footer-links h4,
+                .footer-social h4 {
+                  font-size: 22px;
+                  letter-spacing: 2px;
+                  color: #fff;
+                  margin-bottom: 18px;
+                }
+
+                .footer-links a,
+                .footer-social a {
+                  display: block;
+                  color: #ccc;
+                  text-decoration: none;
+                  font-size: 16px;
+                  letter-spacing: 1.2px;
+                  margin-bottom: 12px;
+                  transition: 0.25s ease;
+                }
+
+                .footer-links a:hover,
+                .footer-social a:hover {
+                  color: #ff8c00;
+                  text-shadow: 0 0 10px rgba(255, 120, 40, 0.8);
+                  transform: translateX(4px);
+                }
+
+                /* DIVIDER */
+                .footer-divider {
+                  width: 100%;
+                  height: 1px;
+                  background: linear-gradient(
+                    90deg,
+                    transparent,
+                    #ff3b1f,
+                    transparent
+                  );
+                  margin: 50px 0 30px;
+                  opacity: 0.6;
+                }
+
+                /* BOTTOM */
+                .footer-bottom {
+                  text-align: center;
+                  font-size: 14px;
+                  letter-spacing: 1px;
+                  color: #777;
+                }
+
+                /* MOBILE */
+                @media (max-width: 900px) {
+                  .akira-footer-inner {
+                    grid-template-columns: 1fr;
+                    text-align: center;
+                  }
+                  .footer-brand p {
+                    margin: 0 auto;
+                  }
+                  .footer-links a:hover,
+                  .footer-social a:hover {
+                    transform: none;
+                  }
+                }
+              </style>
+
+              <footer class="akira-footer">
+                <div class="akira-footer-inner">
+                  <div class="footer-brand">
+                    <h3>AKIRA</h3>
+                    <p>
+                      Akira is the Fire Fist. No distance. No tools. Only
+                      impact.
+                    </p>
+                  </div>
+
+                  <div class="footer-links">
+                    <h4>Navigate</h4>
+                    <a href="#">Home</a>
+                    <a href="#">Lore</a>
+                    <a href="#">How to Buy</a>
+                    <a href="https://t.me/theoriginofakira">Community</a>
+                  </div>
+
+                  <div class="footer-social">
+                    <h4>Community</h4>
+                    <a href="https://x.com/akiraattack">X (Twitter)</a>
+                    <a href="https://t.me/theoriginofakira">Telegram</a>
+                    <a href="#">Discord</a>
+                  </div>
+                </div>
+
+                <div class="footer-divider"></div>
+
+                <div class="footer-bottom">
+                  © 2026 AKIRA. All rights reserved.
+                </div>
+              </footer>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="speculationrules">
+      {
+        "prefetch": [
+          {
+            "source": "document",
+            "where": {
+              "and": [
+                { "href_matches": "/*" },
+                {
+                  "not": {
+                    "href_matches": [
+                      "/wp-*.php",
+                      "/wp-admin/*",
+                      "/wp-content/uploads/*",
+                      "/wp-content/*",
+                      "/wp-content/plugins/*",
+                      "/wp-content/themes/twentytwentyfive/*",
+                      "/*\\?(.+)"
+                    ]
+                  }
+                },
+                { "not": { "selector_matches": "a[rel~=\"nofollow\"]" } },
+                {
+                  "not": { "selector_matches": ".no-prefetch, .no-prefetch a" }
+                }
+              ]
+            },
+            "eagerness": "conservative"
+          }
+        ]
+      }
+    </script>
+    <script type="text/javascript">
+      const lazyloadRunObserver = () => {
+        const lazyloadBackgrounds = document.querySelectorAll(
+          `.e-con.e-parent:not(.e-lazyloaded)`,
+        );
+        const lazyloadBackgroundObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                let lazyloadBackground = entry.target;
+                if (lazyloadBackground) {
+                  lazyloadBackground.classList.add("e-lazyloaded");
+                }
+                lazyloadBackgroundObserver.unobserve(entry.target);
+              }
+            });
+          },
+          { rootMargin: "200px 0px 200px 0px" },
+        );
+        lazyloadBackgrounds.forEach((lazyloadBackground) => {
+          lazyloadBackgroundObserver.observe(lazyloadBackground);
+        });
+      };
+      const events = ["DOMContentLoaded", "elementor/lazyload/observe"];
+      events.forEach((event) => {
+        document.addEventListener(event, lazyloadRunObserver);
+      });
+    </script>
+    <script id="wp-block-template-skip-link-js-after">
+      (function () {
+        var skipLinkTarget = document.querySelector("main"),
+          sibling,
+          skipLinkTargetID,
+          skipLink;
+
+        // Early exit if a skip-link target can't be located.
+        if (!skipLinkTarget) {
+          return;
+        }
+
+        /*
+         * Get the site wrapper.
+         * The skip-link will be injected in the beginning of it.
+         */
+        sibling = document.querySelector(".wp-site-blocks");
+
+        // Early exit if the root element was not found.
+        if (!sibling) {
+          return;
+        }
+
+        // Get the skip-link target's ID, and generate one if it doesn't exist.
+        skipLinkTargetID = skipLinkTarget.id;
+        if (!skipLinkTargetID) {
+          skipLinkTargetID = "wp--skip-link--target";
+          skipLinkTarget.id = skipLinkTargetID;
+        }
+
+        // Create the skip link.
+        skipLink = document.createElement("a");
+        skipLink.classList.add("skip-link", "screen-reader-text");
+        skipLink.id = "wp-skip-link";
+        skipLink.href = "#" + skipLinkTargetID;
+        skipLink.innerText = "Skip to content";
+
+        // Inject the skip link.
+        sibling.parentElement.insertBefore(skipLink, sibling);
+      })();
+
+      //# sourceURL=wp-block-template-skip-link-js-after
+    </script>
+    <script
+      src="https://akiraa.fun/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.23.3"
+      id="elementor-pro-webpack-runtime-js"
+    ></script>
+    <script
+      src="https://akiraa.fun/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.23.4"
+      id="elementor-webpack-runtime-js"
+    ></script>
+    <script
+      src="https://akiraa.fun/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"
+      id="jquery-core-js"
+    ></script>
+    <script
+      src="https://akiraa.fun/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"
+      id="jquery-migrate-js"
+    ></script>
+    <script
+      src="https://akiraa.fun/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.23.4"
+      id="elementor-frontend-modules-js"
+    ></script>
+    <script
+      src="https://akiraa.fun/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1"
+      id="wp-hooks-js"
+    ></script>
+    <script
+      src="https://akiraa.fun/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375"
+      id="wp-i18n-js"
+    ></script>
+    <script id="wp-i18n-js-after">
+      wp.i18n.setLocaleData({ "text direction\u0004ltr": ["ltr"] });
+      //# sourceURL=wp-i18n-js-after
+    </script>
+    <script id="elementor-pro-frontend-js-before">
+      var ElementorProFrontendConfig = {
+        ajaxurl: "https:\/\/akiraa.fun\/wp-admin\/admin-ajax.php",
+        nonce: "564dd79aa8",
+        urls: {
+          assets:
+            "https:\/\/akiraa.fun\/wp-content\/plugins\/elementor-pro\/assets\/",
+          rest: "https:\/\/akiraa.fun\/index.php\/wp-json\/",
+        },
+        shareButtonsNetworks: {
+          facebook: { title: "Facebook", has_counter: true },
+          twitter: { title: "Twitter" },
+          linkedin: { title: "LinkedIn", has_counter: true },
+          pinterest: { title: "Pinterest", has_counter: true },
+          reddit: { title: "Reddit", has_counter: true },
+          vk: { title: "VK", has_counter: true },
+          odnoklassniki: { title: "OK", has_counter: true },
+          tumblr: { title: "Tumblr" },
+          digg: { title: "Digg" },
+          skype: { title: "Skype" },
+          stumbleupon: { title: "StumbleUpon", has_counter: true },
+          mix: { title: "Mix" },
+          telegram: { title: "Telegram" },
+          pocket: { title: "Pocket", has_counter: true },
+          xing: { title: "XING", has_counter: true },
+          whatsapp: { title: "WhatsApp" },
+          email: { title: "Email" },
+          print: { title: "Print" },
+          "x-twitter": { title: "X" },
+          threads: { title: "Threads" },
+        },
+        facebook_sdk: { lang: "en_US", app_id: "" },
+        lottie: {
+          defaultAnimationUrl:
+            "https:\/\/akiraa.fun\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json",
+        },
+      };
+      //# sourceURL=elementor-pro-frontend-js-before
+    </script>
+    <script
+      src="https://akiraa.fun/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=3.23.3"
+      id="elementor-pro-frontend-js"
+    ></script>
+    <script
+      src="https://akiraa.fun/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.min.js?ver=4.0.2"
+      id="elementor-waypoints-js"
+    ></script>
+    <script
+      src="https://akiraa.fun/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3"
+      id="jquery-ui-core-js"
+    ></script>
+    <script id="elementor-frontend-js-before">
+      var elementorFrontendConfig = {
+        environmentMode: {
+          edit: false,
+          wpPreview: false,
+          isScriptDebug: false,
+        },
+        i18n: {
+          shareOnFacebook: "Share on Facebook",
+          shareOnTwitter: "Share on Twitter",
+          pinIt: "Pin it",
+          download: "Download",
+          downloadImage: "Download image",
+          fullscreen: "Fullscreen",
+          zoom: "Zoom",
+          share: "Share",
+          playVideo: "Play Video",
+          previous: "Previous",
+          next: "Next",
+          close: "Close",
+          a11yCarouselWrapperAriaLabel:
+            "Carousel | Horizontal scrolling: Arrow Left & Right",
+          a11yCarouselPrevSlideMessage: "Previous slide",
+          a11yCarouselNextSlideMessage: "Next slide",
+          a11yCarouselFirstSlideMessage: "This is the first slide",
+          a11yCarouselLastSlideMessage: "This is the last slide",
+          a11yCarouselPaginationBulletMessage: "Go to slide",
+        },
+        is_rtl: false,
+        breakpoints: { xs: 0, sm: 480, md: 768, lg: 1025, xl: 1440, xxl: 1600 },
+        responsive: {
+          breakpoints: {
+            mobile: {
+              label: "Mobile Portrait",
+              value: 767,
+              default_value: 767,
+              direction: "max",
+              is_enabled: true,
+            },
+            mobile_extra: {
+              label: "Mobile Landscape",
+              value: 880,
+              default_value: 880,
+              direction: "max",
+              is_enabled: false,
+            },
+            tablet: {
+              label: "Tablet Portrait",
+              value: 1024,
+              default_value: 1024,
+              direction: "max",
+              is_enabled: true,
+            },
+            tablet_extra: {
+              label: "Tablet Landscape",
+              value: 1200,
+              default_value: 1200,
+              direction: "max",
+              is_enabled: false,
+            },
+            laptop: {
+              label: "Laptop",
+              value: 1366,
+              default_value: 1366,
+              direction: "max",
+              is_enabled: false,
+            },
+            widescreen: {
+              label: "Widescreen",
+              value: 2400,
+              default_value: 2400,
+              direction: "min",
+              is_enabled: false,
+            },
+          },
+        },
+        version: "3.23.4",
+        is_static: false,
+        experimentalFeatures: {
+          e_optimized_css_loading: true,
+          e_font_icon_svg: true,
+          additional_custom_breakpoints: true,
+          container: true,
+          container_grid: true,
+          e_swiper_latest: true,
+          e_nested_atomic_repeaters: true,
+          e_optimized_control_loading: true,
+          e_onboarding: true,
+          theme_builder_v2: true,
+          home_screen: true,
+          editor_v2: true,
+          "ai-layout": true,
+          e_lazyload: true,
+          e_element_cache: true,
+          "link-in-bio": true,
+          "floating-buttons": true,
+          "display-conditions": true,
+          "form-submissions": true,
+          "taxonomy-filter": true,
+          search: true,
+        },
+        urls: {
+          assets:
+            "https:\/\/akiraa.fun\/wp-content\/plugins\/elementor\/assets\/",
+          ajaxurl: "https:\/\/akiraa.fun\/wp-admin\/admin-ajax.php",
+        },
+        nonces: { floatingButtonsClickTracking: "471b939c83" },
+        swiperClass: "swiper",
+        settings: { page: [], editorPreferences: [] },
+        kit: {
+          active_breakpoints: ["viewport_mobile", "viewport_tablet"],
+          global_image_lightbox: "yes",
+          lightbox_enable_counter: "yes",
+          lightbox_enable_fullscreen: "yes",
+          lightbox_enable_zoom: "yes",
+          lightbox_enable_share: "yes",
+          lightbox_title_src: "title",
+          lightbox_description_src: "description",
+        },
+        post: { id: 8, title: "Akira", excerpt: "", featuredImage: false },
+      };
+      //# sourceURL=elementor-frontend-js-before
+    </script>
+    <script
+      src="https://akiraa.fun/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.23.4"
+      id="elementor-frontend-js"
+    ></script>
+    <script
+      src="https://akiraa.fun/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=3.23.3"
+      id="pro-elements-handlers-js"
+    ></script>
+    <script id="wp-emoji-settings" type="application/json">
+      {
+        "baseUrl": "https://s.w.org/images/core/emoji/17.0.2/72x72/",
+        "ext": ".png",
+        "svgUrl": "https://s.w.org/images/core/emoji/17.0.2/svg/",
+        "svgExt": ".svg",
+        "source": {
+          "concatemoji": "https://akiraa.fun/wp-includes/js/wp-emoji-release.min.js?ver=6.9"
+        }
+      }
+    </script>
+    <script type="module">
+      /*! This file is auto-generated */
+      const a = JSON.parse(
+          document.getElementById("wp-emoji-settings").textContent,
+        ),
+        o = ((window._wpemojiSettings = a), "wpEmojiSettingsSupports"),
+        s = ["flag", "emoji"];
+      function i(e) {
+        try {
+          var t = { supportTests: e, timestamp: new Date().valueOf() };
+          sessionStorage.setItem(o, JSON.stringify(t));
+        } catch (e) {}
+      }
+      function c(e, t, n) {
+        (e.clearRect(0, 0, e.canvas.width, e.canvas.height),
+          e.fillText(t, 0, 0));
+        t = new Uint32Array(
+          e.getImageData(0, 0, e.canvas.width, e.canvas.height).data,
+        );
+        (e.clearRect(0, 0, e.canvas.width, e.canvas.height),
+          e.fillText(n, 0, 0));
+        const a = new Uint32Array(
+          e.getImageData(0, 0, e.canvas.width, e.canvas.height).data,
+        );
+        return t.every((e, t) => e === a[t]);
+      }
+      function p(e, t) {
+        (e.clearRect(0, 0, e.canvas.width, e.canvas.height),
+          e.fillText(t, 0, 0));
+        var n = e.getImageData(16, 16, 1, 1);
+        for (let e = 0; e < n.data.length; e++) if (0 !== n.data[e]) return !1;
+        return !0;
+      }
+      function u(e, t, n, a) {
+        switch (t) {
+          case "flag":
+            return n(
+              e,
+              "\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f",
+              "\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f",
+            )
+              ? !1
+              : !n(
+                  e,
+                  "\ud83c\udde8\ud83c\uddf6",
+                  "\ud83c\udde8\u200b\ud83c\uddf6",
+                ) &&
+                  !n(
+                    e,
+                    "\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
+                    "\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f",
+                  );
+          case "emoji":
+            return !a(e, "\ud83e\u1fac8");
+        }
+        return !1;
+      }
+      function f(e, t, n, a) {
+        let r;
+        const o = (r =
+            "undefined" != typeof WorkerGlobalScope &&
+            self instanceof WorkerGlobalScope
+              ? new OffscreenCanvas(300, 150)
+              : document.createElement("canvas")).getContext("2d", {
+            willReadFrequently: !0,
+          }),
+          s = ((o.textBaseline = "top"), (o.font = "600 32px Arial"), {});
+        return (
+          e.forEach((e) => {
+            s[e] = t(o, e, n, a);
+          }),
+          s
+        );
+      }
+      function r(e) {
+        var t = document.createElement("script");
+        ((t.src = e), (t.defer = !0), document.head.appendChild(t));
+      }
+      ((a.supports = { everything: !0, everythingExceptFlag: !0 }),
+        new Promise((t) => {
+          let n = (function () {
+            try {
+              var e = JSON.parse(sessionStorage.getItem(o));
+              if (
+                "object" == typeof e &&
+                "number" == typeof e.timestamp &&
+                new Date().valueOf() < e.timestamp + 604800 &&
+                "object" == typeof e.supportTests
+              )
+                return e.supportTests;
+            } catch (e) {}
+            return null;
+          })();
+          if (!n) {
+            if (
+              "undefined" != typeof Worker &&
+              "undefined" != typeof OffscreenCanvas &&
+              "undefined" != typeof URL &&
+              URL.createObjectURL &&
+              "undefined" != typeof Blob
+            )
+              try {
+                var e =
+                    "postMessage(" +
+                    f.toString() +
+                    "(" +
+                    [
+                      JSON.stringify(s),
+                      u.toString(),
+                      c.toString(),
+                      p.toString(),
+                    ].join(",") +
+                    "));",
+                  a = new Blob([e], { type: "text/javascript" });
+                const r = new Worker(URL.createObjectURL(a), {
+                  name: "wpTestEmojiSupports",
+                });
+                return void (r.onmessage = (e) => {
+                  (i((n = e.data)), r.terminate(), t(n));
+                });
+              } catch (e) {}
+            i((n = f(s, u, c, p)));
+          }
+          t(n);
+        }).then((e) => {
+          for (const n in e)
+            ((a.supports[n] = e[n]),
+              (a.supports.everything = a.supports.everything && a.supports[n]),
+              "flag" !== n &&
+                (a.supports.everythingExceptFlag =
+                  a.supports.everythingExceptFlag && a.supports[n]));
+          var t;
+          ((a.supports.everythingExceptFlag =
+            a.supports.everythingExceptFlag && !a.supports.flag),
+            a.supports.everything ||
+              ((t = a.source || {}).concatemoji
+                ? r(t.concatemoji)
+                : t.wpemoji && t.twemoji && (r(t.twemoji), r(t.wpemoji))));
+        }));
+      //# sourceURL=https://akiraa.fun/wp-includes/js/wp-emoji-loader.min.js
+    </script>
+  </body>
+</html>
+
+<!-- Page cached by LiteSpeed Cache 7.7 on 2026-01-17 06:37:28 -->
